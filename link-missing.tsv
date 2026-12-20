@@ -1,4 +1,4 @@
-# link census of bba88260cbfd8a0c3351ea3ed5a510ab91a2d601 on 2026-12-19 objects=3242 missing=4457
+# link census of 89de97c47204b528a9e7ff12f8b458999c2085b6 on 2026-12-20 objects=3242 missing=4462
 symbol	referrers	first_referrer
 ??1ObjectModule@@UAE@XZ	154	src/Code/GameEngine/Source/GameLogic/Object/AISpecialPower/AISpecialPowerUpdate.cpp
 ?allocate@?$allocator@D@_STL@@SAPADIPBX@Z	111	src/Code/GameEngineDevice/Source/W3DDevice/GameClient/Drawable/W3DRopeDraw.cpp
@@ -1359,7 +1359,6 @@ _bfmeLogMsg574	2	src/Code/GameEngine/Source/GameLogic/ScriptEngine/LuaScriptEngi
 ??1NotifyTargetsOfImminentProbableCrushingUpdate@@UAE@XZ	1	src/unk/O0024EEBB.cpp
 ??1ObjectFilterRecord@@QAE@XZ	1	src/Code/GameEngine/Source/GameLogic/System/ObjectFilter.cpp
 ??1ObjectSMCHelper@@UAE@XZ	1	src/Code/GameEngine/Source/GameLogic/Object/Object.cpp
-??1OrCondition@@MAE@XZ	1	src/Code/GameEngine/Source/GameLogic/ScriptEngine/Scripts.cpp
 ??1OwnedItem@@QAE@XZ	1	src/unk/O00402C0F.cpp
 ??1PSPlayerStats@@QAE@XZ	1	src/Code/GameEngine/Source/GameNetwork/GameSpy/PeerDefs.cpp
 ??1PanelSlot@Impl@ArmyUnitSwapperMovieClip@StrategicHUD@@QAE@XZ	1	src/Code/GameEngine/Source/GameClient/Gui/InGame/Strategic/StrategicHUDArmyUnitSwapperMovieClip.cpp
@@ -2800,8 +2799,13 @@ _bfmeLogMsg574	2	src/Code/GameEngine/Source/GameLogic/ScriptEngine/LuaScriptEngi
 ?g_007ED97C@@3IA	1	src/Code/GameEngine/Source/GameNetwork/ConnectionManager.cpp
 ?g_00BE3908@@3QBUFieldParse@@B	1	src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptEngine.cpp
 ?g_00C082F0@@3QBUFieldParse@@B	1	src/unk/O0020D4E3.cpp
+?g_00C36290@@3QBUFieldParse@@B	1	src/unk/G003EE6F7.cpp
+?g_00C38658@@3QBUFieldParse@@B	1	src/unk/G00404715.cpp
 ?g_00C3A730@@3QBUFieldParse@@B	1	src/unk/O00417AB8.cpp
+?g_00C3AF18@@3QBUFieldParse@@B	1	src/unk/O0041E6BE.cpp
+?g_00C3BC20@@3QBUFieldParse@@B	1	src/unk/O00420977.cpp
 ?g_00C49CB0@@3QBUFieldParse@@B	1	src/unk/G00483C1A.cpp
+?g_00C6CFD0@@3QBUFieldParse@@B	1	src/unk/G0056A983.cpp
 ?g_00DB9D48@@3QBUFieldParse@@B	1	src/Code/GameEngine/Source/GameLogic/Object/CreateAHero.cpp
 ?g_00DC0138@@3PAUBuffTypeConfig@@A	1	src/Code/GameEngine/Source/GameClient/BuffManager.cpp
 ?g_00DCB4CC@@3HA	1	src/Code/GameEngine/Source/GameLogic/Object/Behavior/GateOpenAndCloseBehavior.cpp
@@ -3801,6 +3805,7 @@ _bfmeLogMsg574	2	src/Code/GameEngine/Source/GameLogic/ScriptEngine/LuaScriptEngi
 ?rva005AEA3E@AptMessenger@@QAEXXZ	1	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptMessengerOnline.cpp
 ?rva005AEBD3@AptMessenger@@QAEXXZ	1	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptMessengerOnline.cpp
 ?rva005AFEF7@ChatWindowsInGame@@QAEHPAX0@Z	1	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptMessenger.cpp
+?rva005B034A@AptMyHero@@QAEXH@Z	1	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptCreateAHeroManager.cpp
 ?rva005B1A6C@AptMyHero@@QAEXXZ	1	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptCreateAHero.cpp
 ?rva005B21DA@AptMyHero@@QAEXPAVCreateAHeroData@@_NH@Z	1	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptCreateAHeroManager.cpp
 ?rva005B54ED@Class@AptCreateAHero@@QAEXII_N@Z	1	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptCreateAHeroClass.cpp

@@ -4415,17 +4415,17 @@
   }
  ],
  "census_policy_version": 1,
- "comparable_input_digest": "dc1eab228913c450594933932a275c9449539b50fadcf17f8677f8666a8881c2",
+ "comparable_input_digest": "c9f35efa7eeb6b97787b0a3bc93e8b50778f5222f4f6819acb0bf9b76d995e25",
  "comparable_inputs": {
   "baseline_sha256": "f008b587570bad693981dc7218588c81d192a1e064b0f7f861539c51156a7640",
   "census_policy_version": 1,
   "compile_profile": "c1ecdd013c3fedd3730e658a93ce0719b7b0e460e7c95e5d29730e3e2cb22fb9",
-  "include_tree": "ebba48322d71276e6588c7cffa5442c3d561c28e",
+  "include_tree": "6acc0bceba4aebb0c9ba1bfa6d9a6120452e833a",
   "retail_data_roots_digest": "0ac1d1f5203e2184633a91b45517abb5c5276604e1ce967df9725404a9a267aa",
   "retained_ref_projection_digest": null,
-  "src_tree": "c920f6e4cd798969faede8295e5c35d14ca1340b"
+  "src_tree": "4e285e5f3fa0010735239d1f40185f40527c4824"
  },
- "content_sha256": "be1d02933f8d88705cf5a54195ab44d5a2208aeb4a488160c061c20798d146a1",
+ "content_sha256": "bb96e2bae8d6eeb4b0491cbd6c4a09a5b9fc25ea524a456e1fa893a854760673",
  "counts": {
   "DEAD_NOOP": 1,
   "LOAD_BEARING_HOLD": 184,
@@ -5221,25 +5221,25 @@
   [
    "src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptCreateAHero.cpp",
    "79cedd8d007a18aeeb601e708718df67786126cf",
-   "bafd7ef849b6218789743cdce0dd1cda28aaccb7a2fba9b1cbc6571d8c407d9a",
+   "a929f923abd1a075ab7853e95e7d9d048c4a7f56e0f64896606c962ba888d12e",
    "11d6d46b4dca92caff8663e8c92cf9af927700f6592e1fb708f1a361b9ee42f4"
   ],
   [
    "src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptCreateAHeroAppearance.cpp",
-   "7ed7668b88a43103d5e0b2b37730165449c708a6",
-   "025de67f0cf5b3022c808eba47cb165558356d102e022c1681c57d19669a7a12",
+   "b7c0fa651e12dbca001f5e658a33002f9c868c71",
+   "26faffe7f146fad4d4efd60069be6002b47abda79db872fd9ddfc3e03255ac05",
    "11d6d46b4dca92caff8663e8c92cf9af927700f6592e1fb708f1a361b9ee42f4"
   ],
   [
    "src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptCreateAHeroClass.cpp",
-   "b3f8c40f056595414dfdc1e341abcebc04c64610",
-   "0ee81216ebd04c78482ae4dd13459cf9c1662ddf4ea332fe8b0a3289dd06660c",
+   "348404fdef9dd82d3b041ff0d0b5ef4ced74378f",
+   "a8e0eaefcf9377ec4c4f413d12e6ab9228320e8fb7aa1b7ebdf0db84a32024c6",
    "11d6d46b4dca92caff8663e8c92cf9af927700f6592e1fb708f1a361b9ee42f4"
   ],
   [
    "src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptCreateAHeroManager.cpp",
    "d0fe42cdd9f15318f48ba3c9d60a6e9ad369f06a",
-   "38d4a58d5913c545826813aeb9ad18ee67a70136982bd002b2ef146be8fc320f",
+   "8d20c771d051bfb873a783a668c3a9922eefeeea4780d8cc8ec861629adb4c59",
    "053d3fada71939b0cce7df48140c0f0c5c828f9d3288c52bdfd9a8b84307583f"
   ],
   [
@@ -5346,8 +5346,8 @@
   ],
   [
    "src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptMyHero.cpp",
-   "4ef91933e30c71fbe5648193dbfef6cc3afc8b1b",
-   "52f967ec85c05c573779c143d158f5269d063bd6e4515c962064dedff1a94f98",
+   "dfcae3d9a85235e258202648dce346f97ac54f61",
+   "a494946166ec692761132e73f967900d0c28e03c11cb765f1ccde7f16b8d6007",
    "2202b2cbc9f71bc91859dc24d5d15f0a95d8baef45063fed8364bb894c4ff3ad"
   ],
   [
@@ -6781,7 +6781,7 @@
   [
    "src/Code/GameEngine/Source/GameLogic/Object/CreateAHeroHero.cpp",
    "daa5cdf1fdfd53e364fdac9bdd7db9ac3dfb7a0b",
-   "eb302d01f9272b3edc7c5707c399343e04e9a2455ecf0d38a187701d711d317c",
+   "021633996e0c620ad11b8e576a093cf192b1818e6b6887f228e746033fc1d397",
    "7705eab627ed57e5fee1dff57a191bc330d2c12766b0bd2fceb41a3fae28ea03"
   ],
   [
@@ -7621,13 +7621,13 @@
   [
    "src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptConditions.cpp",
    "3c1208ef8f64c3c95a3be6adfdc5b438a7e25d17",
-   "d967a8c895a67c78c89ed9f08fbf5eb229348391b570f8172ebe4393728787c5",
+   "ee87dba7f9b253e0e292debba653ee376f96dff50bdd592c2887fb30bd6dabca",
    "11d6d46b4dca92caff8663e8c92cf9af927700f6592e1fb708f1a361b9ee42f4"
   ],
   [
    "src/Code/GameEngine/Source/GameLogic/ScriptEngine/ScriptEngine.cpp",
    "658262bbfbef3f2e92b02b5703644468798922c4",
-   "129ea2fab5fcadbfd32ae0256ec07b309bfa599e40969f5d111f579e8f0a109f",
+   "ca47171744c4cf20a7ed8d1bf7f6e872128e4a1cb934f375b9ed1a9e79363425",
    "a36a462a61da070a1558f7e886671c286e7fdd2335b2f7e7c6cb37f5ad4ebc84"
   ],
   [
@@ -7638,8 +7638,8 @@
   ],
   [
    "src/Code/GameEngine/Source/GameLogic/ScriptEngine/Scripts.cpp",
-   "381edc12a127018b2b4730b65633cfbe54cbd622",
-   "4ec3e87fc8c0ee50f485ecc1ce29973ade32a469ec1b0e30b30d95d62457893b",
+   "b684592b1bbce1affa5ab9eb7bf03a7b09fc9787",
+   "75f128ce8d2362b0b123fd158c02dc2a2627299cecae2087ebe321a47f89ce2d",
    "19dfcdeac79d37faad7b7ec6103d6dca2cc66c61693daf223eb0d0380ba0bdb6"
   ],
   [
@@ -7687,13 +7687,13 @@
   [
    "src/Code/GameEngine/Source/GameLogic/SkirmishAI/AISpecialPowers/AISpellBookPowers/AISpellBookArmyBreaker.cpp",
    "f4cfd10b709c7a7b4e5226113eaa84c2b05e0be8",
-   "7bedfcc621b8da0b567bbf92dc82bd0e422f18a3426c86390c0f30ea14d1381e",
+   "cf56d29854ec26f692ca831b70047c75c4c3a19cf59f1c9cf5c59cbca8dbe2e0",
    "232e6c6c4193552ee4a12785378b342a8c8a746a2a5f069d5bf2ef0fb8226277"
   ],
   [
    "src/Code/GameEngine/Source/GameLogic/SkirmishAI/AISpecialPowers/AISpellBookPowers/AISpellBookAssistBattle.cpp",
    "3fb335185ffc941e848a27277b317f5373e95694",
-   "7bedfcc621b8da0b567bbf92dc82bd0e422f18a3426c86390c0f30ea14d1381e",
+   "cf56d29854ec26f692ca831b70047c75c4c3a19cf59f1c9cf5c59cbca8dbe2e0",
    "232e6c6c4193552ee4a12785378b342a8c8a746a2a5f069d5bf2ef0fb8226277"
   ],
   [
@@ -10213,13 +10213,13 @@
   [
    "src/Code/Libraries/Source/shroudmanager/shroudmanager_data.cpp",
    "1d24fe1afde09b9cffe485521c07cef365289d78",
-   "6b82f9c6d6c9cc8f22c9500e12479b4d38a1ebfc41883e200d89cea233ce74aa",
+   "0cdf1390f075d5d7dccb0552798c5084947f9491dcf2096f06e2dafd3062019a",
    "ec729354d991c376467380ceb6130daa79a100e37a3a1517e7a073c3998302fc"
   ],
   [
    "src/Code/Libraries/Source/shroudmanager/shroudmanager_impl.cpp",
-   "c600324717e36870d15f3b2237d3a89707d3fea8",
-   "4b20baa85a0bb92eae9b093592455ff0c283bd2c55250e6eeb258e4f960503b1",
+   "77609409a0ac4106f6240f5bf057516017a3365a",
+   "1e83c6e585bac8f9982ed2c5d738d20999236b9de17648c13ba5ef42bbf988d9",
    "62bbc4c7392d6ca2764af73ddd113e205dca4e44bb4dd89e2d5f246071e6e596"
   ],
   [
@@ -13650,8 +13650,8 @@
   ],
   [
    "src/unk/G003EE6F7.cpp",
-   "5e83c5089828ae52bd12df2a856195e0003122a8",
-   "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "64245096a68acf544a0f68630cc0f480a5501d04",
+   "c31d1e06ab53f71c3d9a0fee6e1c8017f6652ffc978cd5bde241ff2424d3b5ad",
    "232e6c6c4193552ee4a12785378b342a8c8a746a2a5f069d5bf2ef0fb8226277"
   ],
   [
@@ -13776,8 +13776,8 @@
   ],
   [
    "src/unk/G00404715.cpp",
-   "9be2c4d6c8d3c0710eebc2a328d358fdd8b9cba5",
-   "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "7f9b4b59ac9c4ec1dfb2ae25f883fefaba4fec74",
+   "c31d1e06ab53f71c3d9a0fee6e1c8017f6652ffc978cd5bde241ff2424d3b5ad",
    "232e6c6c4193552ee4a12785378b342a8c8a746a2a5f069d5bf2ef0fb8226277"
   ],
   [
@@ -15768,8 +15768,8 @@
   ],
   [
    "src/unk/G0056A983.cpp",
-   "52653c842400abb7a4e2190089adf894a80deb7b",
-   "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "2b8cb41fce181413c6f9383bb658b112aaa07b1a",
+   "c31d1e06ab53f71c3d9a0fee6e1c8017f6652ffc978cd5bde241ff2424d3b5ad",
    "232e6c6c4193552ee4a12785378b342a8c8a746a2a5f069d5bf2ef0fb8226277"
   ],
   [
@@ -19951,7 +19951,7 @@
   [
    "src/unk/O003CF6B7.cpp",
    "c30bc923142148136b315016953650e779005b75",
-   "f96e67f05a8e668da594a9e804aaee5bddde39da46a5e4b79d2acf0efcb373c3",
+   "235eae0043f98516cd713c8b0bca30bc4c74b581af3f5787e97ba943787bd556",
    "232e6c6c4193552ee4a12785378b342a8c8a746a2a5f069d5bf2ef0fb8226277"
   ],
   [
@@ -20184,8 +20184,8 @@
   ],
   [
    "src/unk/O0041E6BE.cpp",
-   "95dedd7d4ef06aa6321656b83a6f6302dcc48f18",
-   "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "f16e40207bf5aeeedf07c9dcc057b528d213bee1",
+   "c31d1e06ab53f71c3d9a0fee6e1c8017f6652ffc978cd5bde241ff2424d3b5ad",
    "11d6d46b4dca92caff8663e8c92cf9af927700f6592e1fb708f1a361b9ee42f4"
   ],
   [
@@ -20202,8 +20202,8 @@
   ],
   [
    "src/unk/O00420977.cpp",
-   "da7543b338773d29f977f0d36cbe5ed568f28b7e",
-   "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "e581956556f6822ddf6c4d860af4a84fcd31102c",
+   "c31d1e06ab53f71c3d9a0fee6e1c8017f6652ffc978cd5bde241ff2424d3b5ad",
    "11d6d46b4dca92caff8663e8c92cf9af927700f6592e1fb708f1a361b9ee42f4"
   ],
   [
@@ -23897,17 +23897,17 @@
    "2110882e1f9d57f5c49a669b61775a38aab005a3f43fa34393e6af4d0b98abd8"
   ]
  ],
- "measured_roster_digest": "90670ecab7d0274f2c3d855050692e75d89f5c609649dffaaa5564587cf51871",
+ "measured_roster_digest": "c610e0e8c128434aa3922c991857ef45681ed75fa4db27e3355810e8f92e0ae7",
  "nightly_status": "partial",
  "notes": [],
- "object_set_sha256": "6de97a1c83d374927763921d7a6b1873d7758c28edeb385b8b18f6ed829418f1",
+ "object_set_sha256": "945f37a99bcd07183e0c9f5d9ebe7800bb78e6875fa2e1c2a368ba2a8c121aa4",
  "projection": {
   "complete": false,
   "digest": null,
   "reason": "no retained reference-base projection was supplied"
  },
- "revision": "bba88260cbfd8a0c3351ea3ed5a510ab91a2d601",
+ "revision": "89de97c47204b528a9e7ff12f8b458999c2085b6",
  "run_attempt": "1",
- "run_id": "50532802744",
+ "run_id": "50674966853",
  "schema": "bfme2-emission-forcers/1"
 }

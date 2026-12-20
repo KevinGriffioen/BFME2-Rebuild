@@ -7,343 +7,343 @@
   "save_load": "not run",
   "starts": "not run"
  },
- "commit": "bba88260cbfd8a0c3351ea3ed5a510ab91a2d601",
+ "commit": "89de97c47204b528a9e7ff12f8b458999c2085b6",
  "compile": {
   "compile_errors": 0,
   "compiled": 3242,
   "expected_shards": 32,
-  "fastest_shard_s": 154.7,
+  "fastest_shard_s": 146.5,
   "files": 3242,
-  "fully_matching": 1016,
+  "fully_matching": 1017,
   "per_shard": [
    {
-    "batch_median_s": 13.4,
-    "busy_pct": 80.3,
+    "batch_median_s": 12.7,
+    "busy_pct": 88.9,
     "cpu_model": "AMD EPYC 4585PX 16-Core Processor",
     "cpus": 2,
-    "files": 87,
-    "seconds": 154.7,
+    "files": 88,
+    "seconds": 146.5,
     "shard": 0,
-    "steal_pct": 0.4
-   },
-   {
-    "batch_median_s": 13.5,
-    "busy_pct": 82.4,
-    "cpu_model": "AMD EPYC 4585PX 16-Core Processor",
-    "cpus": 2,
-    "files": 99,
-    "seconds": 186.5,
-    "shard": 1,
     "steal_pct": 0.2
    },
    {
-    "batch_median_s": 22.8,
-    "busy_pct": 64.3,
+    "batch_median_s": 16.3,
+    "busy_pct": 86.7,
+    "cpu_model": "AMD EPYC 4585PX 16-Core Processor",
+    "cpus": 2,
+    "files": 98,
+    "seconds": 198.6,
+    "shard": 1,
+    "steal_pct": 0.4
+   },
+   {
+    "batch_median_s": 16.6,
+    "busy_pct": 83.1,
     "cpu_model": "AMD EPYC 4585PX 16-Core Processor",
     "cpus": 2,
     "files": 99,
-    "seconds": 277.1,
+    "seconds": 214.9,
     "shard": 2,
     "steal_pct": 0.6
    },
    {
-    "batch_median_s": 19.8,
-    "busy_pct": 67.8,
+    "batch_median_s": 15.4,
+    "busy_pct": 87.7,
     "cpu_model": "AMD EPYC 4585PX 16-Core Processor",
     "cpus": 2,
-    "files": 100,
-    "seconds": 261.7,
+    "files": 101,
+    "seconds": 209.4,
     "shard": 3,
-    "steal_pct": 0.7
+    "steal_pct": 0.1
    },
    {
-    "batch_median_s": 16.0,
-    "busy_pct": 84.4,
+    "batch_median_s": 13.8,
+    "busy_pct": 90.3,
     "cpu_model": "AMD EPYC 4585PX 16-Core Processor",
     "cpus": 2,
-    "files": 100,
-    "seconds": 204.4,
+    "files": 101,
+    "seconds": 179.3,
     "shard": 4,
-    "steal_pct": 0.5
+    "steal_pct": 0.1
    },
    {
-    "batch_median_s": 14.4,
-    "busy_pct": 81.3,
+    "batch_median_s": 15.1,
+    "busy_pct": 89.6,
     "cpu_model": "AMD EPYC 4585PX 16-Core Processor",
     "cpus": 2,
-    "files": 101,
-    "seconds": 196.9,
+    "files": 102,
+    "seconds": 209.8,
     "shard": 5,
-    "steal_pct": 0.3
+    "steal_pct": 0.1
    },
    {
-    "batch_median_s": 19.7,
-    "busy_pct": 67.8,
+    "batch_median_s": 14.7,
+    "busy_pct": 90.4,
     "cpu_model": "AMD EPYC 4585PX 16-Core Processor",
     "cpus": 2,
-    "files": 101,
-    "seconds": 262.7,
+    "files": 102,
+    "seconds": 202.4,
     "shard": 6,
-    "steal_pct": 0.7
-   },
-   {
-    "batch_median_s": 12.5,
-    "busy_pct": 80.1,
-    "cpu_model": "AMD EPYC 4585PX 16-Core Processor",
-    "cpus": 2,
-    "files": 101,
-    "seconds": 175.0,
-    "shard": 7,
-    "steal_pct": 0.3
-   },
-   {
-    "batch_median_s": 20.9,
-    "busy_pct": 68.5,
-    "cpu_model": "AMD EPYC 4585PX 16-Core Processor",
-    "cpus": 2,
-    "files": 102,
-    "seconds": 285.3,
-    "shard": 8,
-    "steal_pct": 0.8
-   },
-   {
-    "batch_median_s": 22.6,
-    "busy_pct": 69.6,
-    "cpu_model": "AMD EPYC 4585PX 16-Core Processor",
-    "cpus": 2,
-    "files": 102,
-    "seconds": 310.1,
-    "shard": 9,
-    "steal_pct": 0.9
-   },
-   {
-    "batch_median_s": 16.4,
-    "busy_pct": 89.3,
-    "cpu_model": "AMD EPYC 4585PX 16-Core Processor",
-    "cpus": 2,
-    "files": 102,
-    "seconds": 216.3,
-    "shard": 10,
     "steal_pct": 0.1
    },
    {
-    "batch_median_s": 25.0,
-    "busy_pct": 59.7,
-    "cpu_model": "AMD EPYC 4585PX 16-Core Processor",
-    "cpus": 2,
-    "files": 102,
-    "seconds": 331.8,
-    "shard": 11,
-    "steal_pct": 0.7
-   },
-   {
-    "batch_median_s": 25.1,
-    "busy_pct": 68.7,
-    "cpu_model": "AMD EPYC 4585PX 16-Core Processor",
-    "cpus": 2,
-    "files": 103,
-    "seconds": 319.6,
-    "shard": 12,
-    "steal_pct": 1.1
-   },
-   {
-    "batch_median_s": 34.4,
-    "busy_pct": 44.2,
-    "cpu_model": "AMD EPYC 4585PX 16-Core Processor",
-    "cpus": 2,
-    "files": 102,
-    "seconds": 508.7,
-    "shard": 13,
-    "steal_pct": 0.7
-   },
-   {
-    "batch_median_s": 31.0,
-    "busy_pct": 44.5,
-    "cpu_model": "AMD EPYC 4585PX 16-Core Processor",
-    "cpus": 2,
-    "files": 102,
-    "seconds": 460.7,
-    "shard": 14,
-    "steal_pct": 0.8
-   },
-   {
-    "batch_median_s": 30.2,
-    "busy_pct": 52.0,
-    "cpu_model": "AMD EPYC 4585PX 16-Core Processor",
-    "cpus": 2,
-    "files": 102,
-    "seconds": 387.3,
-    "shard": 15,
-    "steal_pct": 0.7
-   },
-   {
-    "batch_median_s": 15.3,
-    "busy_pct": 79.8,
-    "cpu_model": "AMD EPYC 4585PX 16-Core Processor",
-    "cpus": 2,
-    "files": 102,
-    "seconds": 206.5,
-    "shard": 16,
-    "steal_pct": 0.3
-   },
-   {
-    "batch_median_s": 14.5,
-    "busy_pct": 87.1,
-    "cpu_model": "AMD EPYC 4585PX 16-Core Processor",
-    "cpus": 2,
-    "files": 102,
-    "seconds": 200.0,
-    "shard": 17,
-    "steal_pct": 0.3
-   },
-   {
-    "batch_median_s": 13.6,
-    "busy_pct": 86.2,
-    "cpu_model": "AMD EPYC 4585PX 16-Core Processor",
-    "cpus": 2,
-    "files": 102,
-    "seconds": 185.4,
-    "shard": 18,
-    "steal_pct": 0.2
-   },
-   {
-    "batch_median_s": 14.8,
-    "busy_pct": 88.5,
-    "cpu_model": "AMD EPYC 4585PX 16-Core Processor",
-    "cpus": 2,
-    "files": 103,
-    "seconds": 197.3,
-    "shard": 19,
-    "steal_pct": 0.1
-   },
-   {
-    "batch_median_s": 14.9,
+    "batch_median_s": 14.2,
     "busy_pct": 89.0,
     "cpu_model": "AMD EPYC 4585PX 16-Core Processor",
     "cpus": 2,
-    "files": 103,
-    "seconds": 203.4,
-    "shard": 20,
-    "steal_pct": 0.1
+    "files": 102,
+    "seconds": 205.7,
+    "shard": 7,
+    "steal_pct": 0.4
    },
    {
-    "batch_median_s": 14.4,
-    "busy_pct": 84.0,
+    "batch_median_s": 13.4,
+    "busy_pct": 85.4,
     "cpu_model": "AMD EPYC 4585PX 16-Core Processor",
     "cpus": 2,
     "files": 102,
-    "seconds": 199.0,
-    "shard": 21,
+    "seconds": 189.1,
+    "shard": 8,
     "steal_pct": 0.2
    },
    {
     "batch_median_s": 17.6,
-    "busy_pct": 64.0,
+    "busy_pct": 77.8,
     "cpu_model": "AMD EPYC 4585PX 16-Core Processor",
     "cpus": 2,
-    "files": 103,
-    "seconds": 272.5,
-    "shard": 22,
-    "steal_pct": 0.5
+    "files": 101,
+    "seconds": 231.3,
+    "shard": 9,
+    "steal_pct": 1.1
    },
    {
-    "batch_median_s": 13.7,
-    "busy_pct": 85.7,
+    "batch_median_s": 20.7,
+    "busy_pct": 68.7,
     "cpu_model": "AMD EPYC 4585PX 16-Core Processor",
     "cpus": 2,
-    "files": 103,
-    "seconds": 181.9,
-    "shard": 23,
-    "steal_pct": 0.3
-   },
-   {
-    "batch_median_s": 18.2,
-    "busy_pct": 79.3,
-    "cpu_model": "AMD EPYC 4585PX 16-Core Processor",
-    "cpus": 2,
-    "files": 102,
-    "seconds": 239.2,
-    "shard": 24,
-    "steal_pct": 0.7
-   },
-   {
-    "batch_median_s": 13.8,
-    "busy_pct": 83.6,
-    "cpu_model": "AMD EPYC 4585PX 16-Core Processor",
-    "cpus": 2,
-    "files": 102,
-    "seconds": 190.9,
-    "shard": 25,
-    "steal_pct": 0.4
+    "files": 101,
+    "seconds": 319.4,
+    "shard": 10,
+    "steal_pct": 1.1
    },
    {
     "batch_median_s": 17.0,
-    "busy_pct": 75.4,
+    "busy_pct": 76.1,
     "cpu_model": "AMD EPYC 4585PX 16-Core Processor",
     "cpus": 2,
-    "files": 103,
-    "seconds": 240.1,
-    "shard": 26,
-    "steal_pct": 0.6
+    "files": 101,
+    "seconds": 236.6,
+    "shard": 11,
+    "steal_pct": 1.1
    },
    {
-    "batch_median_s": 14.9,
-    "busy_pct": 87.8,
+    "batch_median_s": 14.0,
+    "busy_pct": 89.0,
     "cpu_model": "AMD EPYC 4585PX 16-Core Processor",
     "cpus": 2,
     "files": 102,
-    "seconds": 199.9,
-    "shard": 27,
-    "steal_pct": 0.3
-   },
-   {
-    "batch_median_s": 13.8,
-    "busy_pct": 86.7,
-    "cpu_model": "AMD EPYC 4585PX 16-Core Processor",
-    "cpus": 2,
-    "files": 102,
-    "seconds": 206.1,
-    "shard": 28,
+    "seconds": 188.2,
+    "shard": 12,
     "steal_pct": 0.1
    },
    {
-    "batch_median_s": 13.9,
-    "busy_pct": 86.0,
+    "batch_median_s": 25.3,
+    "busy_pct": 65.3,
     "cpu_model": "AMD EPYC 4585PX 16-Core Processor",
     "cpus": 2,
     "files": 102,
-    "seconds": 204.1,
-    "shard": 29,
-    "steal_pct": 0.5
+    "seconds": 342.0,
+    "shard": 13,
+    "steal_pct": 1.2
    },
    {
-    "batch_median_s": 16.5,
-    "busy_pct": 79.5,
+    "batch_median_s": 25.4,
+    "busy_pct": 66.2,
     "cpu_model": "AMD EPYC 4585PX 16-Core Processor",
     "cpus": 2,
     "files": 102,
-    "seconds": 220.1,
-    "shard": 30,
+    "seconds": 322.3,
+    "shard": 14,
+    "steal_pct": 1.0
+   },
+   {
+    "batch_median_s": 22.0,
+    "busy_pct": 68.7,
+    "cpu_model": "AMD EPYC 4585PX 16-Core Processor",
+    "cpus": 2,
+    "files": 102,
+    "seconds": 299.6,
+    "shard": 15,
+    "steal_pct": 1.0
+   },
+   {
+    "batch_median_s": 12.7,
+    "busy_pct": 86.4,
+    "cpu_model": "AMD EPYC 4585PX 16-Core Processor",
+    "cpus": 2,
+    "files": 102,
+    "seconds": 189.4,
+    "shard": 16,
+    "steal_pct": 0.1
+   },
+   {
+    "batch_median_s": 14.3,
+    "busy_pct": 85.5,
+    "cpu_model": "AMD EPYC 4585PX 16-Core Processor",
+    "cpus": 2,
+    "files": 102,
+    "seconds": 204.4,
+    "shard": 17,
     "steal_pct": 0.4
    },
    {
-    "batch_median_s": 16.0,
-    "busy_pct": 79.2,
+    "batch_median_s": 15.2,
+    "busy_pct": 77.9,
     "cpu_model": "AMD EPYC 4585PX 16-Core Processor",
     "cpus": 2,
     "files": 102,
-    "seconds": 211.6,
+    "seconds": 216.4,
+    "shard": 18,
+    "steal_pct": 0.7
+   },
+   {
+    "batch_median_s": 13.4,
+    "busy_pct": 83.9,
+    "cpu_model": "AMD EPYC 4585PX 16-Core Processor",
+    "cpus": 2,
+    "files": 102,
+    "seconds": 190.2,
+    "shard": 19,
+    "steal_pct": 0.2
+   },
+   {
+    "batch_median_s": 19.8,
+    "busy_pct": 75.0,
+    "cpu_model": "AMD EPYC 4585PX 16-Core Processor",
+    "cpus": 2,
+    "files": 102,
+    "seconds": 262.0,
+    "shard": 20,
+    "steal_pct": 2.8
+   },
+   {
+    "batch_median_s": 13.4,
+    "busy_pct": 88.4,
+    "cpu_model": "AMD EPYC 4585PX 16-Core Processor",
+    "cpus": 2,
+    "files": 102,
+    "seconds": 183.2,
+    "shard": 21,
+    "steal_pct": 0.1
+   },
+   {
+    "batch_median_s": 21.2,
+    "busy_pct": 64.7,
+    "cpu_model": "AMD EPYC 4585PX 16-Core Processor",
+    "cpus": 2,
+    "files": 102,
+    "seconds": 291.0,
+    "shard": 22,
+    "steal_pct": 0.6
+   },
+   {
+    "batch_median_s": 19.3,
+    "busy_pct": 68.8,
+    "cpu_model": "AMD EPYC 4585PX 16-Core Processor",
+    "cpus": 2,
+    "files": 102,
+    "seconds": 269.1,
+    "shard": 23,
+    "steal_pct": 0.6
+   },
+   {
+    "batch_median_s": 21.1,
+    "busy_pct": 66.5,
+    "cpu_model": "AMD EPYC 4585PX 16-Core Processor",
+    "cpus": 2,
+    "files": 102,
+    "seconds": 292.3,
+    "shard": 24,
+    "steal_pct": 0.6
+   },
+   {
+    "batch_median_s": 12.4,
+    "busy_pct": 89.7,
+    "cpu_model": "AMD EPYC 4585PX 16-Core Processor",
+    "cpus": 2,
+    "files": 102,
+    "seconds": 169.3,
+    "shard": 25,
+    "steal_pct": 0.0
+   },
+   {
+    "batch_median_s": 14.7,
+    "busy_pct": 84.7,
+    "cpu_model": "AMD EPYC 4585PX 16-Core Processor",
+    "cpus": 2,
+    "files": 103,
+    "seconds": 194.8,
+    "shard": 26,
+    "steal_pct": 0.3
+   },
+   {
+    "batch_median_s": 15.9,
+    "busy_pct": 84.0,
+    "cpu_model": "AMD EPYC 4585PX 16-Core Processor",
+    "cpus": 2,
+    "files": 103,
+    "seconds": 226.9,
+    "shard": 27,
+    "steal_pct": 0.6
+   },
+   {
+    "batch_median_s": 15.5,
+    "busy_pct": 86.4,
+    "cpu_model": "AMD EPYC 4585PX 16-Core Processor",
+    "cpus": 2,
+    "files": 103,
+    "seconds": 213.8,
+    "shard": 28,
+    "steal_pct": 0.4
+   },
+   {
+    "batch_median_s": 20.6,
+    "busy_pct": 68.7,
+    "cpu_model": "AMD EPYC 4585PX 16-Core Processor",
+    "cpus": 2,
+    "files": 102,
+    "seconds": 289.7,
+    "shard": 29,
+    "steal_pct": 0.6
+   },
+   {
+    "batch_median_s": 21.2,
+    "busy_pct": 69.5,
+    "cpu_model": "AMD EPYC 4585PX 16-Core Processor",
+    "cpus": 2,
+    "files": 103,
+    "seconds": 284.9,
+    "shard": 30,
+    "steal_pct": 0.6
+   },
+   {
+    "batch_median_s": 13.0,
+    "busy_pct": 81.3,
+    "cpu_model": "AMD EPYC 4585PX 16-Core Processor",
+    "cpus": 2,
+    "files": 102,
+    "seconds": 179.2,
     "shard": 31,
     "steal_pct": 0.4
    }
   ],
   "problem": null,
   "shards": 32,
-  "slowest_shard_s": 508.7
+  "slowest_shard_s": 342.0
  },
  "compile_ok": true,
  "control_caught": null,
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "equal_frames": null,
  "event": "schedule",
  "files_substituted": null,
@@ -354,24 +354,24 @@
  },
  "functions": null,
  "games_skipped": false,
- "headline": "compiles (3242 of 3242 files compile, 1016 match completely); game run not live yet",
+ "headline": "compiles (3242 of 3242 files compile, 1017 match completely); game run not live yet",
  "hybrid_link": {
   "base": "hybrid-link-ref-a4df5d39b2",
   "base_sha256": "1c551831cf4fa3a093dc55bab9e6c700a3fc19d83ca4fb27414e0bb2513b626e",
   "bridges": 583,
-  "candidate_files": 1016,
+  "candidate_files": 1017,
   "duplicates": 0,
   "excluded": 179,
-  "files_substituted": 837,
+  "files_substituted": 838,
   "first_errors": [],
-  "functions": 9346,
+  "functions": 9347,
   "image": true,
-  "link_seconds": 829,
+  "link_seconds": 426,
   "predicted_duplicates": 0,
   "predicted_unresolved": 0,
   "reason": null,
   "schema": "bfme2-hybrid-link/1",
-  "sha": "bba88260cbfd8a0c3351ea3ed5a510ab91a2d601",
+  "sha": "89de97c47204b528a9e7ff12f8b458999c2085b6",
   "size_check_blocking": 0,
   "status": "linked",
   "unresolved": 0
@@ -429,34 +429,34 @@
   ],
   "duplicates": 45,
   "emission_forcers": {
-   "comparable_input_digest": "dc1eab228913c450594933932a275c9449539b50fadcf17f8677f8666a8881c2",
-   "content_sha256": "be1d02933f8d88705cf5a54195ab44d5a2208aeb4a488160c061c20798d146a1",
+   "comparable_input_digest": "c9f35efa7eeb6b97787b0a3bc93e8b50778f5222f4f6819acb0bf9b76d995e25",
+   "content_sha256": "bb96e2bae8d6eeb4b0491cbd6c4a09a5b9fc25ea524a456e1fa893a854760673",
    "counts": {
     "DEAD_NOOP": 1,
     "LOAD_BEARING_HOLD": 184,
     "REDUNDANT_CANDIDATE": 0
    },
-   "file_sha256": "ad1787ae1476944aa42b9305a332f75c15bbff3a49f89aa2451093f52fcbbb9d",
+   "file_sha256": "2e8ff537aaada4ef65a60c9008f33437b3650767316f60ba9d8cfd59821737ea",
    "inventory": "rebuilt-objects-only",
-   "measured_roster_digest": "90670ecab7d0274f2c3d855050692e75d89f5c609649dffaaa5564587cf51871",
+   "measured_roster_digest": "c610e0e8c128434aa3922c991857ef45681ed75fa4db27e3355810e8f92e0ae7",
    "nightly_status": "partial",
-   "object_set_sha256": "6de97a1c83d374927763921d7a6b1873d7758c28edeb385b8b18f6ed829418f1",
-   "revision": "bba88260cbfd8a0c3351ea3ed5a510ab91a2d601",
+   "object_set_sha256": "945f37a99bcd07183e0c9f5d9ebe7800bb78e6875fa2e1c2a368ba2a8c121aa4",
+   "revision": "89de97c47204b528a9e7ff12f8b458999c2085b6",
    "run_attempt": "1",
-   "run_id": "50532802744",
+   "run_id": "50674966853",
    "schema": "bfme2-emission-forcers/1"
   },
-  "missing": 4457,
+  "missing": 4462,
   "missing_by_kind": {
    "c": 100,
-   "c++": 4343,
+   "c++": 4348,
    "import": 14
   },
   "names_sha256": "8d1bc6cffc1a3409bcb5bed85d48399953c2111d83961ffee0f8457069722171",
-  "needed": 13096,
+  "needed": 13101,
   "objects": 3242,
   "program_functions": [
-   20758,
+   20759,
    41563
   ],
   "provided": 8639,
@@ -467,7 +467,7 @@
     "comdat": 76,
     "common": 4,
     "library": 509,
-    "missing": 4457,
+    "missing": 4462,
     "multiply_defined": 25,
     "strong": 6785,
     "weak_default": 1231
@@ -475,24 +475,24 @@
    "object_shadows_library": 1,
    "pair": [
     7374,
-    13096
+    13101
    ],
    "resolved": 7374,
    "selection_not_asserted": 42
   },
-  "revision": "bba88260cbfd8a0c3351ea3ed5a510ab91a2d601",
+  "revision": "89de97c47204b528a9e7ff12f8b458999c2085b6",
   "sidecar": {
-   "header_sha256": "828b687c3e0029fa8750e57e5a16094c31c3fa9a0558902645e9c123e4a7f341",
-   "object_set_sha256": "6de97a1c83d374927763921d7a6b1873d7758c28edeb385b8b18f6ed829418f1",
-   "records_sha256": "0a62b4e099a7fac9c6bfff7a99e23755ca08f85e1a469331a0c0db69e1546eee",
+   "header_sha256": "7e43bd41813ad1a82504387f4a2e37116f6fbca9bb87b27ad72d42b4015c3290",
+   "object_set_sha256": "945f37a99bcd07183e0c9f5d9ebe7800bb78e6875fa2e1c2a368ba2a8c121aa4",
+   "records_sha256": "82ab734def2ecd7639cd469b8a3fb9d788490d064abbda33a94f3f4495214e35",
    "schema": "bfme2-link-sidecar/1"
   }
  },
  "linking_headline": "referenced",
  "linking_measured": {
-  "date": "2026-12-19",
-  "run_url": "https://github.com/Open-BFME/BFME2-Rebuild/actions/runs/50532802744",
-  "sha": "bba88260cbfd8a0c3351ea3ed5a510ab91a2d601",
+  "date": "2026-12-20",
+  "run_url": "https://github.com/Open-BFME/BFME2-Rebuild/actions/runs/50674966853",
+  "sha": "89de97c47204b528a9e7ff12f8b458999c2085b6",
   "this_run": true
  },
  "linking_unit": "names",
@@ -500,26 +500,26 @@
  "odr_census": {
   "collisions": 1,
   "definitions": 6032,
-  "file_sha256": "154c58045c55b8371a214abe437d983380b9b9843758a5c8a2ded794987c5108",
+  "file_sha256": "7a04235d2593591647e1ed4f1c748224baab9d1af714b5cef09294142253bf06",
   "files": 7187,
   "names": [
    "Rva005EE816"
   ],
-  "revision": "bba88260cbfd8a0c3351ea3ed5a510ab91a2d601",
-  "run_id": "50532802744",
+  "revision": "89de97c47204b528a9e7ff12f8b458999c2085b6",
+  "run_id": "50674966853",
   "schema": "bfme2-odr-census/1"
  },
  "plan": null,
  "provided_required_symbols": [
   8639,
-  13096
+  13101
  ],
  "result": "partial",
- "run_id": "50532802744",
- "run_url": "https://github.com/Open-BFME/BFME2-Rebuild/actions/runs/50532802744",
+ "run_id": "50674966853",
+ "run_url": "https://github.com/Open-BFME/BFME2-Rebuild/actions/runs/50674966853",
  "save_load": null,
  "schema": "bfme2-nightly/1",
- "sha": "bba88260cbfd8a0c3351ea3ed5a510ab91a2d601",
+ "sha": "89de97c47204b528a9e7ff12f8b458999c2085b6",
  "simulation_equal": null,
  "size_check": null,
  "skirmish": null,
@@ -531,15 +531,16 @@
  "stopped": null,
  "tests": {},
  "timings": {
-  "compile_slowest_shard_s": 508.7,
+  "compile_slowest_shard_s": 342.0,
   "link_and_play": null,
   "run": {
    "jobs": 35,
    "runner_minutes": {
-    "compile": 154.3,
-    "hybrid_link": 16.0
+    "compile": 146.4,
+    "hybrid_link": 9.2,
+    "publish": 0.0
    },
-   "wall_minutes": 38.3
+   "wall_minutes": 30.6
   }
  }
 }
