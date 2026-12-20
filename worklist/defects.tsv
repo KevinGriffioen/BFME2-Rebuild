@@ -1,4 +1,4 @@
-# measured_utc=2026-12-20T07:22:52Z revision=2cd9418792bbdd380b80494d670a6e1727896f92 defect_tus=1150 defect_bytes=804476 wrong_reference=356 misnamed=216 partial=101 unproven_match=4214 unproven_unmeasured=0 forcers=historical(bba88260cbfd)
+# measured_utc=2026-12-20T14:28:33Z revision=89de97c47204b528a9e7ff12f8b458999c2085b6 defect_tus=1150 defect_bytes=804179 wrong_reference=353 misnamed=216 partial=101 unproven_match=4214 unproven_unmeasured=0 forcers=historical(bba88260cbfd)
 rank	tu	defect_bytes	defect_rows	wrong_reference	misnamed	partial	unproven_match	unproven_match_bytes	partial_min_pct	forcer_holds	category
 1	src/Code/Libraries/Source/Apt/AptActionInterpreter.cpp	18886	58	0	0	0	58	18886			named
 2	src/nbench/Benchmark/nbench1.c	15297	42	0	0	0	42	15297			named
@@ -34,13 +34,13 @@ rank	tu	defect_bytes	defect_rows	wrong_reference	misnamed	partial	unproven_match
 32	src/Code/GameEngine/Source/GameNetwork/ConnectionManager.cpp	4590	21	10	1	1	9	1646	99.8		named
 33	src/Code/GameEngine/Source/GameLogic/System/CastleSystem.cpp	4497	27	2	0	1	24	3898	90.1		named
 34	src/Code/Libraries/Source/WWVegas/WW3D2/boxrobj.cpp	4379	16	0	0	0	16	4379			named
-35	src/Code/GameEngine/Source/GameLogic/ScriptEngine/Scripts.cpp	4086	38	4	2	0	32	3518			named
-36	src/Code/Libraries/Source/Apt/AptArray.cpp	4038	9	0	0	0	9	4038			named
-37	src/Code/GameEngine/Source/GameLogic/Object/Update/PhysicsUpdate.cpp	4010	12	0	0	1	11	3290	94.6		named
-38	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptLanLobby.cpp	3922	12	0	0	0	12	3922			named
-39	src/Code/Libraries/Source/WWVegas/WW3D2/pointgr.cpp	3891	6	0	1	0	5	3870			named
-40	src/Code/GameEngine/Source/GameClient/FXList.cpp	3821	39	4	4	1	30	2964	77.6		named
-41	src/Code/GameEngine/Source/GameLogic/Map/TerrainLogic.cpp	3812	13	0	0	0	13	3812			named
+35	src/Code/Libraries/Source/Apt/AptArray.cpp	4038	9	0	0	0	9	4038			named
+36	src/Code/GameEngine/Source/GameLogic/Object/Update/PhysicsUpdate.cpp	4010	12	0	0	1	11	3290	94.6		named
+37	src/Code/GameEngine/Source/GameClient/Gui/GUICallbacks/Apt/AptLanLobby.cpp	3922	12	0	0	0	12	3922			named
+38	src/Code/Libraries/Source/WWVegas/WW3D2/pointgr.cpp	3891	6	0	1	0	5	3870			named
+39	src/Code/GameEngine/Source/GameClient/FXList.cpp	3821	39	4	4	1	30	2964	77.6		named
+40	src/Code/GameEngine/Source/GameLogic/Map/TerrainLogic.cpp	3812	13	0	0	0	13	3812			named
+41	src/Code/GameEngine/Source/GameLogic/ScriptEngine/Scripts.cpp	3789	35	1	2	0	32	3518			named
 42	src/Code/Libraries/Source/debug/debug_debug.cpp	3679	18	0	0	3	15	3400	76.3		named
 43	src/Code/Libraries/Source/WWVegas/WW3D2/vertmaterial.cpp	3675	9	0	0	0	9	3675			named
 44	src/Code/GameEngine/Source/GameNetwork/GameSpy/Thread/PeerThread.cpp	3672	21	3	0	0	18	2958			named
