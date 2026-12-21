@@ -13,7 +13,7 @@ text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
 </style>
 <rect class="card" x="0.5" y="0.5" width="879" height="343" rx="12"/>
 <text class="muted" x="28" y="36" font-size="12" font-weight="600" letter-spacing="1.4">BATTLE FOR MIDDLE-EARTH II · REBUILD</text>
-<text class="muted" x="852" y="36" font-size="12" text-anchor="end">21 Dec 2026 · measured by machine, daily at noon ET</text>
+<text class="muted" x="852" y="36" font-size="12" text-anchor="end">22 Dec 2026 · measured by machine, daily at noon ET</text>
 <text class="strong" x="28" y="68" font-size="22" font-weight="700">Road to a game built from source</text>
 <rect class="box" x="28" y="92" width="400" height="150" rx="10"/>
 <text class="muted" x="52" y="122" font-size="12" font-weight="600" letter-spacing="1.4">BYTE MATCH</text>
@@ -24,7 +24,7 @@ text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
 <rect class="box" x="452" y="92" width="400" height="150" rx="10"/>
 <text class="muted" x="476" y="122" font-size="12" font-weight="600" letter-spacing="1.4">LINKING</text>
 <text class="strong" x="476" y="178" font-size="54" font-weight="700">65.9%</text>
-<text class="muted" x="476" y="204" font-size="13">of the names a full game needs: 8,639 of 13,101</text>
+<text class="muted" x="476" y="204" font-size="13">of the names a full game needs: 8,639 of 13,102</text>
 <rect class="track" x="476" y="216" width="352" height="10" rx="5"/>
 <rect class="blue" x="476" y="216" width="232.1" height="10" rx="5"/>
 <text class="strong" x="28" y="286" font-size="24" font-weight="700">14,061</text>
