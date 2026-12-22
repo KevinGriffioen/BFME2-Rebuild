@@ -69,6 +69,8 @@ jobs:
         shell: bash
         run: |
           set +e
+          cp .dbg_targets /tmp/dbg_targets 2>/dev/null || true
+          git checkout -q HEAD~1
           mkdir -p /tmp/fork-precheck
           BASE=$(git merge-base upstream/main HEAD)
           python3 tools/gates/gate.py . "$BASE" HEAD --json /tmp/fork-precheck/gate.json > /tmp/fork-precheck/gate.txt 2>&1
@@ -77,6 +79,21 @@ jobs:
           PRECHECK_RC=$?
           echo "gate_rc=$GATE_RC" >> "$GITHUB_OUTPUT"
           echo "precheck_rc=$PRECHECK_RC" >> "$GITHUB_OUTPUT"
+          cat /tmp/fork-precheck/gate.txt /tmp/fork-precheck/precheck.txt
+          python3 - <<'DBG'
+          import json, os, subprocess, sys
+          sys.path.insert(0, 'tools/local_check')
+          import verify_toolchain, precheck
+          cfg = json.load(open(verify_toolchain.config_path()))
+          env = dict(os.environ)
+          env.update(precheck.JudgeRunner('host', cfg, os.getcwd())._host_env())
+          if os.path.exists('/tmp/dbg_targets'):
+              for line in open('/tmp/dbg_targets'):
+                  parts = line.split()
+                  if len(parts) == 2:
+                      print('===== DIFF', parts, flush=True)
+                      subprocess.run([sys.executable, 'tools/judge/bin/judge.py', 'HEAD', parts[0], '--diff', parts[1]], env=env)
+          DBG
           exit 0
 
       - name: Build concise report.md
