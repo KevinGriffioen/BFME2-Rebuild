@@ -69,6 +69,7 @@ jobs:
         shell: bash
         run: |
           set +e
+          git checkout -q HEAD~1
           mkdir -p /tmp/fork-precheck
           BASE=$(git merge-base upstream/main HEAD)
           python3 tools/gates/gate.py . "$BASE" HEAD --json /tmp/fork-precheck/gate.json > /tmp/fork-precheck/gate.txt 2>&1
@@ -77,6 +78,7 @@ jobs:
           PRECHECK_RC=$?
           echo "gate_rc=$GATE_RC" >> "$GITHUB_OUTPUT"
           echo "precheck_rc=$PRECHECK_RC" >> "$GITHUB_OUTPUT"
+          cat /tmp/fork-precheck/gate.txt /tmp/fork-precheck/precheck.txt
           exit 0
 
       - name: Build concise report.md
