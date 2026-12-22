@@ -454,7 +454,7 @@
    281,
    "same",
    "fieldparse:ini-token",
-   "game.dat:0x009ba870 IgnoreArmorUpgrade (src/unk/O0024EEBB.cpp:2967)"
+   "game.dat:0x009ba870 IgnoreArmorUpgrade (src/unk/O0024EEBB.cpp:2977)"
   ],
   [
    "ArmorUpgradeModuleData",
@@ -462,7 +462,7 @@
    280,
    "same",
    "fieldparse:ini-token",
-   "game.dat:0x009ba870 KillArmorUpgrade (src/unk/O0024EEBB.cpp:2966)"
+   "game.dat:0x009ba870 KillArmorUpgrade (src/unk/O0024EEBB.cpp:2976)"
   ],
   [
    "ArrowStormUpdateModuleData",
@@ -846,7 +846,7 @@
    12,
    "same",
    "fieldparse:ini-token",
-   "game.dat:0x007f1cc8 DepositAmount (src/unk/O0024EEBB.cpp:2720)"
+   "game.dat:0x007f1cc8 DepositAmount (src/unk/O0024EEBB.cpp:2730)"
   ],
   [
    "AutoDepositUpdateModuleData",
@@ -854,7 +854,7 @@
    8,
    "same",
    "fieldparse:ini-token",
-   "game.dat:0x007f1cc8 DepositTiming (src/unk/O0024EEBB.cpp:2718)"
+   "game.dat:0x007f1cc8 DepositTiming (src/unk/O0024EEBB.cpp:2728)"
   ],
   [
    "AutoDepositUpdateModuleData",
@@ -862,7 +862,7 @@
    32,
    "same",
    "fieldparse:ini-token",
-   "game.dat:0x007f1cc8 GiveNoXP (src/unk/O0024EEBB.cpp:2724)"
+   "game.dat:0x007f1cc8 GiveNoXP (src/unk/O0024EEBB.cpp:2734)"
   ],
   [
    "AutoDepositUpdateModuleData",
@@ -870,7 +870,7 @@
    16,
    "same",
    "fieldparse:ini-token",
-   "game.dat:0x007f1cc8 InitialCaptureBonus (src/unk/O0024EEBB.cpp:2721)"
+   "game.dat:0x007f1cc8 InitialCaptureBonus (src/unk/O0024EEBB.cpp:2731)"
   ],
   [
    "AutoDepositUpdateModuleData",
@@ -878,7 +878,7 @@
    33,
    "same",
    "fieldparse:ini-token",
-   "game.dat:0x007f1cc8 OnlyWhenGarrisoned (src/unk/O0024EEBB.cpp:2725)"
+   "game.dat:0x007f1cc8 OnlyWhenGarrisoned (src/unk/O0024EEBB.cpp:2735)"
   ],
   [
    "AutoDepositUpdateModuleData",
@@ -886,7 +886,7 @@
    20,
    "same",
    "fieldparse:ini-token",
-   "game.dat:0x007f1cc8 Upgrade (src/unk/O0024EEBB.cpp:2719)"
+   "game.dat:0x007f1cc8 Upgrade (src/unk/O0024EEBB.cpp:2729)"
   ],
   [
    "AutoDepositUpdateModuleData",
@@ -894,7 +894,7 @@
    24,
    "same",
    "fieldparse:ini-token",
-   "game.dat:0x007f1cc8 UpgradeBonusPercent (src/unk/O0024EEBB.cpp:2722)"
+   "game.dat:0x007f1cc8 UpgradeBonusPercent (src/unk/O0024EEBB.cpp:2732)"
   ],
   [
    "AutoDepositUpdateModuleData",
@@ -902,7 +902,7 @@
    28,
    "same",
    "fieldparse:ini-token",
-   "game.dat:0x007f1cc8 UpgradeMustBePresent (src/unk/O0024EEBB.cpp:2723)"
+   "game.dat:0x007f1cc8 UpgradeMustBePresent (src/unk/O0024EEBB.cpp:2733)"
   ],
   [
    "AutoFindHealingUpdateModuleData",
@@ -3406,7 +3406,7 @@
    8,
    "same",
    "fieldparse:ini-token",
-   "game.dat:0x007f2358 AttachToTargetBone (src/unk/O0024EEBB.cpp:2871)"
+   "game.dat:0x007f2358 AttachToTargetBone (src/unk/O0024EEBB.cpp:2881)"
   ],
   [
    "FadeAndDieOrnamentUpdateModuleData",
@@ -3414,7 +3414,7 @@
    12,
    "same",
    "fieldparse:ini-token",
-   "game.dat:0x007f2358 Envelope (src/unk/O0024EEBB.cpp:2872)"
+   "game.dat:0x007f2358 Envelope (src/unk/O0024EEBB.cpp:2882)"
   ],
   [
    "FadeAndDieOrnamentUpdateModuleData",
@@ -3422,7 +3422,7 @@
    52,
    "same",
    "fieldparse:ini-token",
-   "game.dat:0x007f2358 FollowTarget (src/unk/O0024EEBB.cpp:2873)"
+   "game.dat:0x007f2358 FollowTarget (src/unk/O0024EEBB.cpp:2883)"
   ],
   [
    "FakePathfindPortalBehaviourModuleData",
@@ -3750,7 +3750,7 @@
    56,
    "same",
    "fieldparse:ini-token",
-   "game.dat:0x007f19f8 GeometryForClosed (src/unk/O0024EEBB.cpp:2649)"
+   "game.dat:0x007f19f8 GeometryForClosed (src/unk/O0024EEBB.cpp:2659)"
   ],
   [
    "GateOpenAndCloseBehaviorModuleData",
@@ -3758,7 +3758,7 @@
    44,
    "same",
    "fieldparse:ini-token",
-   "game.dat:0x007f19f8 GeometryForOpen (src/unk/O0024EEBB.cpp:2648)"
+   "game.dat:0x007f19f8 GeometryForOpen (src/unk/O0024EEBB.cpp:2658)"
   ],
   [
    "GateOpenAndCloseBehaviorModuleData",
@@ -3766,7 +3766,7 @@
    8,
    "same",
    "fieldparse:ini-token",
-   "game.dat:0x007f19f8 OpenByDefault (src/unk/O0024EEBB.cpp:2643)"
+   "game.dat:0x007f19f8 OpenByDefault (src/unk/O0024EEBB.cpp:2653)"
   ],
   [
    "GateOpenAndCloseBehaviorModuleData",
@@ -3774,7 +3774,7 @@
    16,
    "same",
    "fieldparse:ini-token",
-   "game.dat:0x007f19f8 PercentOpenForPathing (src/unk/O0024EEBB.cpp:2645)"
+   "game.dat:0x007f19f8 PercentOpenForPathing (src/unk/O0024EEBB.cpp:2655)"
   ],
   [
    "GateOpenAndCloseBehaviorModuleData",
@@ -3782,7 +3782,7 @@
    20,
    "same",
    "fieldparse:ini-token",
-   "game.dat:0x007f19f8 Proxy (src/unk/O0024EEBB.cpp:2646)"
+   "game.dat:0x007f19f8 Proxy (src/unk/O0024EEBB.cpp:2656)"
   ],
   [
    "GateOpenAndCloseBehaviorModuleData",
@@ -3790,7 +3790,7 @@
    24,
    "same",
    "fieldparse:ini-token",
-   "game.dat:0x007f19f8 RepelCollidingUnits (src/unk/O0024EEBB.cpp:2647)"
+   "game.dat:0x007f19f8 RepelCollidingUnits (src/unk/O0024EEBB.cpp:2657)"
   ],
   [
    "GateOpenAndCloseBehaviorModuleData",
@@ -3798,7 +3798,7 @@
    12,
    "same",
    "fieldparse:ini-token",
-   "game.dat:0x007f19f8 ResetTimeInMilliseconds (src/unk/O0024EEBB.cpp:2644)"
+   "game.dat:0x007f19f8 ResetTimeInMilliseconds (src/unk/O0024EEBB.cpp:2654)"
   ],
   [
    "GateOpenAndCloseBehaviorModuleData",
@@ -3806,7 +3806,7 @@
    36,
    "same",
    "fieldparse:ini-token",
-   "game.dat:0x007f19f8 SoundClosingGateLoop (src/unk/O0024EEBB.cpp:2652)"
+   "game.dat:0x007f19f8 SoundClosingGateLoop (src/unk/O0024EEBB.cpp:2662)"
   ],
   [
    "GateOpenAndCloseBehaviorModuleData",
@@ -3814,7 +3814,7 @@
    40,
    "same",
    "fieldparse:ini-token",
-   "game.dat:0x007f19f8 SoundFinishedClosingGate (src/unk/O0024EEBB.cpp:2653)"
+   "game.dat:0x007f19f8 SoundFinishedClosingGate (src/unk/O0024EEBB.cpp:2663)"
   ],
   [
    "GateOpenAndCloseBehaviorModuleData",
@@ -3822,7 +3822,7 @@
    32,
    "same",
    "fieldparse:ini-token",
-   "game.dat:0x007f19f8 SoundFinishedOpeningGate (src/unk/O0024EEBB.cpp:2651)"
+   "game.dat:0x007f19f8 SoundFinishedOpeningGate (src/unk/O0024EEBB.cpp:2661)"
   ],
   [
    "GateOpenAndCloseBehaviorModuleData",
@@ -3830,7 +3830,7 @@
    28,
    "same",
    "fieldparse:ini-token",
-   "game.dat:0x007f19f8 SoundOpeningGateLoop (src/unk/O0024EEBB.cpp:2650)"
+   "game.dat:0x007f19f8 SoundOpeningGateLoop (src/unk/O0024EEBB.cpp:2660)"
   ],
   [
    "GateOpenAndCloseBehaviorModuleData",
@@ -3838,7 +3838,7 @@
    72,
    "same",
    "fieldparse:ini-token",
-   "game.dat:0x007f19f8 TimeBeforePlayingClosedSound (src/unk/O0024EEBB.cpp:2655)"
+   "game.dat:0x007f19f8 TimeBeforePlayingClosedSound (src/unk/O0024EEBB.cpp:2665)"
   ],
   [
    "GateOpenAndCloseBehaviorModuleData",
@@ -3846,7 +3846,7 @@
    68,
    "same",
    "fieldparse:ini-token",
-   "game.dat:0x007f19f8 TimeBeforePlayingOpenSound (src/unk/O0024EEBB.cpp:2654)"
+   "game.dat:0x007f19f8 TimeBeforePlayingOpenSound (src/unk/O0024EEBB.cpp:2664)"
   ],
   [
    "GeometryUpgradeModuleData",
@@ -4318,7 +4318,7 @@
    8,
    "same",
    "fieldparse:ini-token",
-   "game.dat:0x007f2318 AttachToTargetBone (src/unk/O0024EEBB.cpp:2858)"
+   "game.dat:0x007f2318 AttachToTargetBone (src/unk/O0024EEBB.cpp:2868)"
   ],
   [
    "HijackerUpdateModuleData",
@@ -4326,7 +4326,7 @@
    12,
    "same",
    "fieldparse:ini-token",
-   "game.dat:0x007f2318 ParachuteName (src/unk/O0024EEBB.cpp:2859)"
+   "game.dat:0x007f2318 ParachuteName (src/unk/O0024EEBB.cpp:2869)"
   ],
   [
    "HitReactionBehaviorModuleData",
@@ -6230,7 +6230,7 @@
    36,
    "same",
    "fieldparse:ini-token",
-   "game.dat:0x007f1e48 AllowAirborneCreation (src/unk/O0024EEBB.cpp:2764)"
+   "game.dat:0x007f1e48 AllowAirborneCreation (src/unk/O0024EEBB.cpp:2774)"
   ],
   [
    "QueueProductionExitUpdateModuleData",
@@ -6238,7 +6238,7 @@
    49,
    "same",
    "fieldparse:ini-token",
-   "game.dat:0x007f1e48 CanRallyToSlaughter (src/unk/O0024EEBB.cpp:2767)"
+   "game.dat:0x007f1e48 CanRallyToSlaughter (src/unk/O0024EEBB.cpp:2777)"
   ],
   [
    "QueueProductionExitUpdateModuleData",
@@ -6246,7 +6246,7 @@
    32,
    "same",
    "fieldparse:ini-token",
-   "game.dat:0x007f1e48 ExitDelay (src/unk/O0024EEBB.cpp:2763)"
+   "game.dat:0x007f1e48 ExitDelay (src/unk/O0024EEBB.cpp:2773)"
   ],
   [
    "QueueProductionExitUpdateModuleData",
@@ -6254,7 +6254,7 @@
    40,
    "same",
    "fieldparse:ini-token",
-   "game.dat:0x007f1e48 InitialBurst (src/unk/O0024EEBB.cpp:2765)"
+   "game.dat:0x007f1e48 InitialBurst (src/unk/O0024EEBB.cpp:2775)"
   ],
   [
    "QueueProductionExitUpdateModuleData",
@@ -6262,7 +6262,7 @@
    20,
    "same",
    "fieldparse:ini-token",
-   "game.dat:0x007f1e48 NaturalRallyPoint (src/unk/O0024EEBB.cpp:2762)"
+   "game.dat:0x007f1e48 NaturalRallyPoint (src/unk/O0024EEBB.cpp:2772)"
   ],
   [
    "QueueProductionExitUpdateModuleData",
@@ -6270,7 +6270,7 @@
    48,
    "same",
    "fieldparse:ini-token",
-   "game.dat:0x007f1e48 NoExitPath (src/unk/O0024EEBB.cpp:2766)"
+   "game.dat:0x007f1e48 NoExitPath (src/unk/O0024EEBB.cpp:2776)"
   ],
   [
    "QueueProductionExitUpdateModuleData",
@@ -6278,7 +6278,7 @@
    44,
    "same",
    "fieldparse:ini-token",
-   "game.dat:0x007f1e48 PlacementViewAngle (src/unk/O0024EEBB.cpp:2761)"
+   "game.dat:0x007f1e48 PlacementViewAngle (src/unk/O0024EEBB.cpp:2771)"
   ],
   [
    "QueueProductionExitUpdateModuleData",
@@ -6286,7 +6286,7 @@
    8,
    "same",
    "fieldparse:ini-token",
-   "game.dat:0x007f1e48 UnitCreatePoint (src/unk/O0024EEBB.cpp:2760)"
+   "game.dat:0x007f1e48 UnitCreatePoint (src/unk/O0024EEBB.cpp:2770)"
   ],
   [
    "QueueProductionExitUpdateModuleData",
@@ -6294,7 +6294,7 @@
    50,
    "same",
    "fieldparse:ini-token",
-   "game.dat:0x007f1e48 UseReturnToFormation (src/unk/O0024EEBB.cpp:2768)"
+   "game.dat:0x007f1e48 UseReturnToFormation (src/unk/O0024EEBB.cpp:2778)"
   ],
   [
    "RadarMarkerClientUpdateModuleData",
@@ -6310,7 +6310,7 @@
    8,
    "same",
    "fieldparse:ini-token",
-   "game.dat:0x007f1ef8 RadarExtendTime (src/unk/O0024EEBB.cpp:2789)"
+   "game.dat:0x007f1ef8 RadarExtendTime (src/unk/O0024EEBB.cpp:2799)"
   ],
   [
    "RadiateFearUpdateModuleData",
@@ -7542,7 +7542,7 @@
    8,
    "same",
    "fieldparse:ini-token",
-   "game.dat:0x007f22d4 SpawnPointBoneName (src/unk/O0024EEBB.cpp:2846)"
+   "game.dat:0x007f22d4 SpawnPointBoneName (src/unk/O0024EEBB.cpp:2856)"
   ],
   [
    "SpawnUnitBehaviorModuleData",
@@ -8014,7 +8014,7 @@
    16,
    "same",
    "fieldparse:ini-token",
-   "game.dat:0x007f1b88 ScanInterval (src/unk/O0024EEBB.cpp:2686)"
+   "game.dat:0x007f1b88 ScanInterval (src/unk/O0024EEBB.cpp:2696)"
   ],
   [
    "SpecialEnemySenseUpdateModuleData",
@@ -8022,7 +8022,7 @@
    12,
    "same",
    "fieldparse:ini-token",
-   "game.dat:0x007f1b88 ScanRange (src/unk/O0024EEBB.cpp:2685)"
+   "game.dat:0x007f1b88 ScanRange (src/unk/O0024EEBB.cpp:2695)"
   ],
   [
    "SpecialEnemySenseUpdateModuleData",
@@ -8030,7 +8030,7 @@
    8,
    "same",
    "fieldparse:ini-token",
-   "game.dat:0x007f1b88 SpecialEnemyFilter (src/unk/O0024EEBB.cpp:2684)"
+   "game.dat:0x007f1b88 SpecialEnemyFilter (src/unk/O0024EEBB.cpp:2694)"
   ],
   [
    "SpecialPowerCompletionDieModuleData",
@@ -9206,7 +9206,7 @@
    8,
    "unproven",
    "fieldparse:ini-token",
-   "game.dat:0x007f2a80 DamageFXTypes (src/unk/O0024EEBB.cpp:3076)"
+   "game.dat:0x007f2a80 DamageFXTypes (src/unk/O0024EEBB.cpp:3086)"
   ],
   [
    "TransitionDamageFXModuleData",
@@ -9214,7 +9214,7 @@
    1356,
    "unproven",
    "fieldparse:ini-token",
-   "game.dat:0x007f2a80 DamageOCLTypes (src/unk/O0024EEBB.cpp:3077)"
+   "game.dat:0x007f2a80 DamageOCLTypes (src/unk/O0024EEBB.cpp:3087)"
   ],
   [
    "TransitionDamageFXModuleData",
@@ -9222,7 +9222,7 @@
    2704,
    "unproven",
    "fieldparse:ini-token",
-   "game.dat:0x007f2a80 DamageParticleTypes (src/unk/O0024EEBB.cpp:3078)"
+   "game.dat:0x007f2a80 DamageParticleTypes (src/unk/O0024EEBB.cpp:3088)"
   ],
   [
    "UnitCrateCollideModuleData",
@@ -11520,7 +11520,7 @@
    4052,
    "interval already named m_hideSubObject",
    "fieldparse:ini-token",
-   "game.dat:0x007f2a80 PristineHideSubObject (src/unk/O0024EEBB.cpp:3189)"
+   "game.dat:0x007f2a80 PristineHideSubObject (src/unk/O0024EEBB.cpp:3199)"
   ],
   [
    "Transport",
@@ -11842,7 +11842,7 @@
   "zh_matched_body": {
    "bodies_compared": 353,
    "candidates": 171,
-   "matched_functions": 23594
+   "matched_functions": 23596
   }
  },
  "ready": 51,
