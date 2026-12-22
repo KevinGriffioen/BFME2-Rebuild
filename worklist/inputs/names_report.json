@@ -7574,7 +7574,7 @@
    80,
    "unproven",
    "fieldparse:ini-token",
-   "game.dat:0x0083f7f8 AbilityAbortRange (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:255)"
+   "game.dat:0x0083f7f8 AbilityAbortRange (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:256)"
   ],
   [
    "SpecialAbilityUpdateModuleData",
@@ -7582,7 +7582,7 @@
    52,
    "unproven",
    "fieldparse:ini-token",
-   "game.dat:0x0083f7f8 ActiveLoopSound (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:285)"
+   "game.dat:0x0083f7f8 ActiveLoopSound (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:286)"
   ],
   [
    "SpecialAbilityUpdateModuleData",
@@ -7590,7 +7590,7 @@
    174,
    "unproven",
    "fieldparse:ini-token",
-   "game.dat:0x0083f7f8 AlwaysValidateSpecialObjects (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:275)"
+   "game.dat:0x0083f7f8 AlwaysValidateSpecialObjects (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:276)"
   ],
   [
    "SpecialAbilityUpdateModuleData",
@@ -7598,7 +7598,7 @@
    177,
    "unproven",
    "fieldparse:ini-token",
-   "game.dat:0x0083f7f8 ApproachRequiresLOS (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:289)"
+   "game.dat:0x0083f7f8 ApproachRequiresLOS (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:290)"
   ],
   [
    "SpecialAbilityUpdateModuleData",
@@ -7606,7 +7606,7 @@
    197,
    "unproven",
    "fieldparse:ini-token",
-   "game.dat:0x0083f7f8 ApproachUntilMembersInRange (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:309)"
+   "game.dat:0x0083f7f8 ApproachUntilMembersInRange (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:310)"
   ],
   [
    "SpecialAbilityUpdateModuleData",
@@ -7614,7 +7614,7 @@
    152,
    "unproven",
    "fieldparse:ini-token",
-   "game.dat:0x0083f7f8 AttributeModifierDuration (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:302)"
+   "game.dat:0x0083f7f8 AttributeModifierDuration (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:303)"
   ],
   [
    "SpecialAbilityUpdateModuleData",
@@ -7622,7 +7622,7 @@
    100,
    "unproven",
    "fieldparse:ini-token",
-   "game.dat:0x0083f7f8 AwardXPForTriggering (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:287)"
+   "game.dat:0x0083f7f8 AwardXPForTriggering (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:288)"
   ],
   [
    "SpecialAbilityUpdateModuleData",
@@ -7630,7 +7630,7 @@
    192,
    "unproven",
    "fieldparse:ini-token",
-   "game.dat:0x0083f7f8 ChainedButton (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:307)"
+   "game.dat:0x0083f7f8 ChainedButton (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:308)"
   ],
   [
    "SpecialAbilityUpdateModuleData",
@@ -7638,7 +7638,7 @@
    178,
    "unproven",
    "fieldparse:ini-token",
-   "game.dat:0x0083f7f8 ChargeAttackSpeedBoost (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:290)"
+   "game.dat:0x0083f7f8 ChargeAttackSpeedBoost (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:291)"
   ],
   [
    "SpecialAbilityUpdateModuleData",
@@ -7646,7 +7646,7 @@
    188,
    "unproven",
    "fieldparse:ini-token",
-   "game.dat:0x0083f7f8 ContactPointOverride (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:300)"
+   "game.dat:0x0083f7f8 ContactPointOverride (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:301)"
   ],
   [
    "SpecialAbilityUpdateModuleData",
@@ -7654,7 +7654,7 @@
    24,
    "unproven",
    "fieldparse:ini-token",
-   "game.dat:0x0083f7f8 CustomAnimAndDuration (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:291)"
+   "game.dat:0x0083f7f8 CustomAnimAndDuration (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:292)"
   ],
   [
    "SpecialAbilityUpdateModuleData",
@@ -7662,7 +7662,7 @@
    60,
    "unproven",
    "fieldparse:ini-token",
-   "game.dat:0x0083f7f8 DisableFXParticleSystem (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:279)"
+   "game.dat:0x0083f7f8 DisableFXParticleSystem (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:280)"
   ],
   [
    "SpecialAbilityUpdateModuleData",
@@ -7670,7 +7670,7 @@
    182,
    "unproven",
    "fieldparse:ini-token",
-   "game.dat:0x0083f7f8 DisableWhenWearingTheRing (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:297)"
+   "game.dat:0x0083f7f8 DisableWhenWearingTheRing (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:298)"
   ],
   [
    "SpecialAbilityUpdateModuleData",
@@ -7678,7 +7678,7 @@
    175,
    "unproven",
    "fieldparse:ini-token",
-   "game.dat:0x0083f7f8 DoCaptureFX (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:280)"
+   "game.dat:0x0083f7f8 DoCaptureFX (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:281)"
   ],
   [
    "SpecialAbilityUpdateModuleData",
@@ -7686,7 +7686,7 @@
    124,
    "unproven",
    "fieldparse:ini-token",
-   "game.dat:0x0083f7f8 EffectDuration (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:270)"
+   "game.dat:0x0083f7f8 EffectDuration (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:271)"
   ],
   [
    "SpecialAbilityUpdateModuleData",
@@ -7694,7 +7694,7 @@
    96,
    "unproven",
    "fieldparse:ini-token",
-   "game.dat:0x0083f7f8 EffectRange (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:272)"
+   "game.dat:0x0083f7f8 EffectRange (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:273)"
   ],
   [
    "SpecialAbilityUpdateModuleData",
@@ -7702,7 +7702,7 @@
    92,
    "unproven",
    "fieldparse:ini-token",
-   "game.dat:0x0083f7f8 EffectValue (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:271)"
+   "game.dat:0x0083f7f8 EffectValue (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:272)"
   ],
   [
    "SpecialAbilityUpdateModuleData",
@@ -7710,7 +7710,7 @@
    88,
    "unproven",
    "fieldparse:ini-token",
-   "game.dat:0x0083f7f8 FleeRangeAfterCompletion (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:278)"
+   "game.dat:0x0083f7f8 FleeRangeAfterCompletion (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:279)"
   ],
   [
    "SpecialAbilityUpdateModuleData",
@@ -7718,7 +7718,7 @@
    156,
    "unproven",
    "fieldparse:ini-token",
-   "game.dat:0x0083f7f8 FreezeAfterTriggerDuration (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:296)"
+   "game.dat:0x0083f7f8 FreezeAfterTriggerDuration (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:297)"
   ],
   [
    "SpecialAbilityUpdateModuleData",
@@ -7726,7 +7726,7 @@
    36,
    "unproven",
    "fieldparse:ini-token",
-   "game.dat:0x0083f7f8 GrabPassengerAnimAndDuration (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:292)"
+   "game.dat:0x0083f7f8 GrabPassengerAnimAndDuration (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:293)"
   ],
   [
    "SpecialAbilityUpdateModuleData",
@@ -7734,7 +7734,7 @@
    48,
    "unproven",
    "fieldparse:ini-token",
-   "game.dat:0x0083f7f8 GrabPassengerHealGainPercent (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:293)"
+   "game.dat:0x0083f7f8 GrabPassengerHealGainPercent (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:294)"
   ],
   [
    "SpecialAbilityUpdateModuleData",
@@ -7742,7 +7742,7 @@
    198,
    "unproven",
    "fieldparse:ini-token",
-   "game.dat:0x0083f7f8 IgnoreFacingCheck (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:310)"
+   "game.dat:0x0083f7f8 IgnoreFacingCheck (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:311)"
   ],
   [
    "SpecialAbilityUpdateModuleData",
@@ -7750,7 +7750,7 @@
    183,
    "unproven",
    "fieldparse:ini-token",
-   "game.dat:0x0083f7f8 Instant (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:305)"
+   "game.dat:0x0083f7f8 Instant (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:306)"
   ],
   [
    "SpecialAbilityUpdateModuleData",
@@ -7758,7 +7758,7 @@
    179,
    "unproven",
    "fieldparse:ini-token",
-   "game.dat:0x0083f7f8 KillAttributeModifierOnExit (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:303)"
+   "game.dat:0x0083f7f8 KillAttributeModifierOnExit (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:304)"
   ],
   [
    "SpecialAbilityUpdateModuleData",
@@ -7766,7 +7766,7 @@
    180,
    "unproven",
    "fieldparse:ini-token",
-   "game.dat:0x0083f7f8 KillAttributeModifierOnRejected (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:304)"
+   "game.dat:0x0083f7f8 KillAttributeModifierOnRejected (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:305)"
   ],
   [
    "SpecialAbilityUpdateModuleData",
@@ -7774,7 +7774,7 @@
    176,
    "unproven",
    "fieldparse:ini-token",
-   "game.dat:0x0083f7f8 LoseStealthOnTrigger (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:286)"
+   "game.dat:0x0083f7f8 LoseStealthOnTrigger (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:287)"
   ],
   [
    "SpecialAbilityUpdateModuleData",
@@ -7782,7 +7782,7 @@
    128,
    "unproven",
    "fieldparse:ini-token",
-   "game.dat:0x0083f7f8 MaxSpecialObjects (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:268)"
+   "game.dat:0x0083f7f8 MaxSpecialObjects (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:269)"
   ],
   [
    "SpecialAbilityUpdateModuleData",
@@ -7790,7 +7790,7 @@
    181,
    "unproven",
    "fieldparse:ini-token",
-   "game.dat:0x0083f7f8 MustFinishAbility (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:295)"
+   "game.dat:0x0083f7f8 MustFinishAbility (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:296)"
   ],
   [
    "SpecialAbilityUpdateModuleData",
@@ -7798,7 +7798,7 @@
    184,
    "unproven",
    "fieldparse:ini-token",
-   "game.dat:0x0083f7f8 NeedCollisionBeforeTrigger (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:306)"
+   "game.dat:0x0083f7f8 NeedCollisionBeforeTrigger (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:307)"
   ],
   [
    "SpecialAbilityUpdateModuleData",
@@ -7806,7 +7806,7 @@
    8,
    "unproven",
    "fieldparse:ini-token",
-   "game.dat:0x0083f7f8 PackSound (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:281)"
+   "game.dat:0x0083f7f8 PackSound (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:282)"
   ],
   [
    "SpecialAbilityUpdateModuleData",
@@ -7814,7 +7814,7 @@
    132,
    "unproven",
    "fieldparse:ini-token",
-   "game.dat:0x0083f7f8 PackTime (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:259)"
+   "game.dat:0x0083f7f8 PackTime (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:260)"
   ],
   [
    "SpecialAbilityUpdateModuleData",
@@ -7822,7 +7822,7 @@
    84,
    "unproven",
    "fieldparse:ini-token",
-   "game.dat:0x0083f7f8 PackUnpackVariationFactor (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:263)"
+   "game.dat:0x0083f7f8 PackUnpackVariationFactor (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:264)"
   ],
   [
    "SpecialAbilityUpdateModuleData",
@@ -7830,7 +7830,7 @@
    148,
    "unproven",
    "fieldparse:ini-token",
-   "game.dat:0x0083f7f8 ParalyzeDurationWhenAborted (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:265)"
+   "game.dat:0x0083f7f8 ParalyzeDurationWhenAborted (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:266)"
   ],
   [
    "SpecialAbilityUpdateModuleData",
@@ -7838,7 +7838,7 @@
    144,
    "unproven",
    "fieldparse:ini-token",
-   "game.dat:0x0083f7f8 ParalyzeDurationWhenCompleted (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:264)"
+   "game.dat:0x0083f7f8 ParalyzeDurationWhenCompleted (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:265)"
   ],
   [
    "SpecialAbilityUpdateModuleData",
@@ -7846,7 +7846,7 @@
    112,
    "unproven",
    "fieldparse:ini-token",
-   "game.dat:0x0083f7f8 PersistentCount (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:258)"
+   "game.dat:0x0083f7f8 PersistentCount (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:259)"
   ],
   [
    "SpecialAbilityUpdateModuleData",
@@ -7854,7 +7854,7 @@
    16,
    "unproven",
    "fieldparse:ini-token",
-   "game.dat:0x0083f7f8 PrepSoundLoop (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:283)"
+   "game.dat:0x0083f7f8 PrepSoundLoop (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:284)"
   ],
   [
    "SpecialAbilityUpdateModuleData",
@@ -7862,7 +7862,7 @@
    164,
    "unproven",
    "fieldparse:ini-token",
-   "game.dat:0x0083f7f8 RejectedConditions (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:299)"
+   "game.dat:0x0083f7f8 RejectedConditions (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:300)"
   ],
   [
    "SpecialAbilityUpdateModuleData",
@@ -7870,7 +7870,7 @@
    160,
    "unproven",
    "fieldparse:ini-token",
-   "game.dat:0x0083f7f8 RequiredConditions (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:298)"
+   "game.dat:0x0083f7f8 RequiredConditions (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:299)"
   ],
   [
    "SpecialAbilityUpdateModuleData",
@@ -7878,7 +7878,7 @@
    104,
    "unproven",
    "fieldparse:ini-token",
-   "game.dat:0x0083f7f8 SkillPointsForTriggering (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:288)"
+   "game.dat:0x0083f7f8 SkillPointsForTriggering (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:289)"
   ],
   [
    "SpecialAbilityUpdateModuleData",
@@ -7886,7 +7886,7 @@
    168,
    "unproven",
    "fieldparse:ini-token",
-   "game.dat:0x0083f7f8 SkipPackingWithNoTarget (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:262)"
+   "game.dat:0x0083f7f8 SkipPackingWithNoTarget (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:263)"
   ],
   [
    "SpecialAbilityUpdateModuleData",
@@ -7894,7 +7894,7 @@
    171,
    "unproven",
    "fieldparse:ini-token",
-   "game.dat:0x0083f7f8 SpecialObjectsPersistWhenOwnerDies (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:274)"
+   "game.dat:0x0083f7f8 SpecialObjectsPersistWhenOwnerDies (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:275)"
   ],
   [
    "SpecialAbilityUpdateModuleData",
@@ -7902,7 +7902,7 @@
    169,
    "unproven",
    "fieldparse:ini-token",
-   "game.dat:0x0083f7f8 SpecialObjectsPersistent (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:269)"
+   "game.dat:0x0083f7f8 SpecialObjectsPersistent (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:270)"
   ],
   [
    "SpecialAbilityUpdateModuleData",
@@ -7910,7 +7910,7 @@
    56,
    "unproven",
    "fieldparse:ini-token",
-   "game.dat:0x0083f7f8 SpecialPowerTemplate (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:253)"
+   "game.dat:0x0083f7f8 SpecialPowerTemplate (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:254)"
   ],
   [
    "SpecialAbilityUpdateModuleData",
@@ -7918,7 +7918,7 @@
    76,
    "unproven",
    "fieldparse:ini-token",
-   "game.dat:0x0083f7f8 StartAbilityRange (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:254)"
+   "game.dat:0x0083f7f8 StartAbilityRange (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:255)"
   ],
   [
    "SpecialAbilityUpdateModuleData",
@@ -7926,7 +7926,7 @@
    196,
    "unproven",
    "fieldparse:ini-token",
-   "game.dat:0x0083f7f8 SuppressForHordes (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:308)"
+   "game.dat:0x0083f7f8 SuppressForHordes (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:309)"
   ],
   [
    "SpecialAbilityUpdateModuleData",
@@ -7934,7 +7934,7 @@
    72,
    "unproven",
    "fieldparse:ini-token",
-   "game.dat:0x0083f7f8 TriggerAttributeModifier (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:301)"
+   "game.dat:0x0083f7f8 TriggerAttributeModifier (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:302)"
   ],
   [
    "SpecialAbilityUpdateModuleData",
@@ -7942,7 +7942,7 @@
    20,
    "unproven",
    "fieldparse:ini-token",
-   "game.dat:0x0083f7f8 TriggerSound (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:284)"
+   "game.dat:0x0083f7f8 TriggerSound (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:285)"
   ],
   [
    "SpecialAbilityUpdateModuleData",
@@ -7950,7 +7950,7 @@
    170,
    "unproven",
    "fieldparse:ini-token",
-   "game.dat:0x0083f7f8 UniqueSpecialObjectTargets (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:273)"
+   "game.dat:0x0083f7f8 UniqueSpecialObjectTargets (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:274)"
   ],
   [
    "SpecialAbilityUpdateModuleData",
@@ -7958,7 +7958,7 @@
    12,
    "unproven",
    "fieldparse:ini-token",
-   "game.dat:0x0083f7f8 UnpackSound (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:282)"
+   "game.dat:0x0083f7f8 UnpackSound (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:283)"
   ],
   [
    "SpecialAbilityUpdateModuleData",
@@ -7966,7 +7966,7 @@
    136,
    "unproven",
    "fieldparse:ini-token",
-   "game.dat:0x0083f7f8 UnpackTime (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:260)"
+   "game.dat:0x0083f7f8 UnpackTime (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:261)"
   ],
   [
    "SpecialAbilityUpdateModuleData",
@@ -7974,7 +7974,7 @@
    108,
    "unproven",
    "fieldparse:ini-token",
-   "game.dat:0x0083f7f8 UnpackingVariation (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:294)"
+   "game.dat:0x0083f7f8 UnpackingVariation (src/Code/GameEngine/Source/GameLogic/Object/Update/SpecialAbilityUpdate.cpp:295)"
   ],
   [
    "SpecialDisguiseUpdateModuleData",
